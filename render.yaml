@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ruota-di-giulio
+    runtime: static
+    buildCommand: echo "Nessuna build necessaria"
+    staticPublishPath: ./public
